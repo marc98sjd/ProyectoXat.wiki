@@ -12,22 +12,9 @@
 <th> Valor</th>
 <th> Comentari</th></tr>
 <tr>
-<td> id_user</td>
-<td> integer</td>
-<td> identificador del usuario dentro de la base de datos</td></tr>
-<tr>
-<td>fecha</td>
-<td>date</td>
-<td>Recoge la fecha y hora actual en el momento que se envia el mensaje</td></tr>
-<tr>
-<td>mensaje</td>
-<td>string</td>
-<td>mensaje que se envia</td></tr>
-<tr>
-<td>id_chat</td>
-<td>integer</td>
-<td>id del chat del barrio en el que se encuentra</td>
-</tr>
+<td> id</td>
+<td> Integer</td>
+<td> identificador de la sala dentro de la base de datos</td></tr>
 <tr>
 <th colspan="3"> RESPONSE (JSON)
 </th></tr>
@@ -39,33 +26,40 @@
 <th> Acció
 </th></tr>
 <tr>
-<td> status
+<td> name
 </td>
-<td> fail/done
+<td> String
 </td>
-<td> 
+<td> Nombre del usuario que ha escrito ese mensaje
 </td></tr>
 <tr>
-<td> fail
+<td> descripcion
 </td>
-<td> textStatus + errorThrown
+<td> String
 </td>
-<td> Error propio de JQuery
+<td> Mensaje que ha escrito el usuario
 </td></tr>
 <tr>
-<td>  done
+<td> created_at
 </td>
-<td> "consigue insertar"
+<td> Timestamp
 </td>
-<td> muestra un console.log,vacía el campo y llama a la funcion mostrar()
-</td></tr></tbody></table>
+<td> Hora de este mensaje.
+</td></tr>
+<tr>
+<td> color
+</td>
+<td> String
+</td>
+<td> Color de usuario para asignarlo a su nombre.
+</td></tr>
+</tbody></table>
 
 
-
-<h1>API ajaxCategorias </h1>
+<h1>API AJAXREQUEST - CREAR MENSAJE </h1>
     <table border="1" class="wikitable" style="border-collapse:collapse;">
 <tbody><tr>
-<th colspan="3"> POST &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a rel="nofollow" target="_blank" class="external free" href="localhost:8000/servicios/xat/{$id_sala}">localhost:8000/servicios/xat/{$id_sala}</a>
+<th colspan="3"> GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a rel="nofollow" target="_blank" class="external free" href="http://localhost:8000/servicios/xat/crearMensaje/{$mensaje}">http://localhost:8000/servicios/xat/crearMensaje/{$mensaje}</a>
 </th></tr>
 <tr>
 <th colspan="3"> REQUEST (entrada <i>plain text</i>)
@@ -75,10 +69,9 @@
 <th> Valor</th>
 <th> Comentari</th></tr>
 <tr>
-<td> $categoria</td>
-<td> string </td>
-<td> String que contiene el nombre de la categoria </td></tr>
-
+<td> id</td>
+<td> Integer</td>
+<td> identificador de la sala dentro de la base de datos</td></tr>
 <tr>
 <th colspan="3"> RESPONSE (JSON)
 </th></tr>
@@ -87,45 +80,38 @@
 </th>
 <th> Valor
 </th>
-<th> 
-   comentari
+<th> Acció
 </th></tr>
 <tr>
-<td> status
+<td> name
 </td>
-<td> fail/done
+<td> String
 </td>
-<td> 
+<td> Nombre del usuario que ha escrito ese mensaje
 </td></tr>
 <tr>
-<td>  fail
+<td> descripcion
 </td>
-<td> textStatus + errorThrown
+<td> String
 </td>
-<td> Error propio de JQuery
+<td> Mensaje que ha escrito el usuario
 </td></tr>
 <tr>
-<td>mensaje</td>
-<td>[
-    {
-        "categoria": "hola",
-        "created_at": "2018-03-05 15:21:21",
-        "desc": "eyyyyy",
-        "id": 1,
-        "imagen": "App/storage/phpWWa3pc",
-        "importante": 0,
-        "titulo": "prueba numero 2",
-        "updated_at": "2018-03-05 15:21:21"
-    }]</td>
-<td>json con las noticias</td>
-</tr>
+<td> created_at
+</td>
+<td> Timestamp
+</td>
+<td> Hora de este mensaje.
+</td></tr>
 <tr>
-<td>  done
+<td> color
 </td>
-<td> "consigue categoria"
+<td> String
 </td>
-<td> muestra mensaje si consigue enseñar
-</td></tr></tbody></table>
+<td> Color de usuario para asignarlo a su nombre.
+</td></tr>
+</tbody></table>
+
 
 
 </html>
