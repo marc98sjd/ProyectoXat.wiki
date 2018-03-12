@@ -17,7 +17,7 @@
 <td> Id del mensaje que se va a comprobar.</td></tr>
 <tr>
 <td> fecha</td>
-<td> Timestamp</td>
+<td> Timestamp "aware"</td>
 <td> Fecha del último mensaje recibido del servidor.</td></tr>
 <tr>
 <th colspan="3"> RESPONSE (JSON)
@@ -53,7 +53,7 @@
 <tr>
 <td> created_at
 </td>
-<td> Timestamp
+<td> Timestamp "aware"
 </td>
 <td> Fecha en la que fue creado/enviado el mensaje.
 </td></tr>
