@@ -17,7 +17,7 @@
 <td> Id del mensaje que se va a comprobar.</td></tr>
 <tr>
 <td> fecha</td>
-<td> Date</td>
+<td> Timestamp</td>
 <td> Fecha del último mensaje recibido del servidor.</td></tr>
 <tr>
 <th colspan="3"> RESPONSE (JSON)
@@ -30,18 +30,39 @@
 <th> Acció
 </th></tr>
 <tr>
-<td> status
+<td> id_sala
 </td>
-<td> success
+<td> Integer
 </td>
-<td> El status de la llamada ajax, si se ha realizado correctamente.
+<td> Id de la sala seleccionada por el usuario.
 </td></tr>
 <tr>
-<td> msj
+<td> name
 </td>
 <td> String
 </td>
-<td> "created successfully"
+<td> Nombre del usuario creador del mensaje
+</td></tr>
+<tr>
+<td> descripcion
+</td>
+<td> String
+</td>
+<td> Contenido del mensaje.
+</td></tr>
+<tr>
+<td> created_at
+</td>
+<td> Timestamp
+</td>
+<td> Fecha en la que fue creado/enviado el mensaje.
+</td></tr>
+<tr>
+<td> color
+</td>
+<td> String
+</td>
+<td> Color que identifica al usuario.
 </td></tr>
 </tbody></table>
 </html>
