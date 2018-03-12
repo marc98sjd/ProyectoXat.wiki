@@ -2,7 +2,7 @@
 <h1>API AJAXREQUEST - COMPROBAR MENSAJE </h1>
     <table border="1" class="wikitable" style="border-collapse:collapse;">
 <tbody><tr>
-<th colspan="3"> GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a rel="nofollow" target="_blank" class="external free" href="http://localhost:8000/servicios/xat/crearMensaje/{$id}/{$mensaje}">http://localhost:8000/servicios/xat/crearMensaje/{$id}/{$mensaje}</a>
+<th colspan="3"> GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a rel="nofollow" target="_blank" class="external free" href="http://localhost:8000/servicios/xat/comprobarMensajes/{id}/{fecha}">http://localhost:8000/servicios/xat/comprobarMensajes/{id}/{fecha}</a>
 </th></tr>
 <tr>
 <th colspan="3"> REQUEST (entrada <i>plain text</i>)
