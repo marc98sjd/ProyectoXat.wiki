@@ -14,11 +14,11 @@
 <tr>
 <td> id</td>
 <td> Integer</td>
-<td> Id de la sala a la que se envia el mensaje.</td></tr>
+<td> Id del mensaje que se va a comprobar.</td></tr>
 <tr>
-<td> mensaje</td>
-<td> String</td>
-<td> Mensaje que ha escrito el usuario en el chat dentro de la sala.</td></tr>
+<td> fecha</td>
+<td> Date</td>
+<td> Fecha del último mensaje recibido del servidor.</td></tr>
 <tr>
 <th colspan="3"> RESPONSE (JSON)
 </th></tr>
